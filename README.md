@@ -1,5 +1,7 @@
 # Capstone-Project
 
+https://youtu.be/tV2Nuw0JPKE
+
 How to run it
 Install Python 3 and the required packages: pip install pandas matplotlib reportlab
 Keep capstone_it_helpdesk.csv inside the data/ folder (it is already there in this repo).
